@@ -29,9 +29,23 @@ Customers were split into six segments by how **recently**, how **often** and ho
 
 ## 2. Why? (Diagnostic)
 
-- **Customers leave after the first order.** 33% bought only once; only half come back within 90 days.
-- **The best buyers went quiet.** At Risk customers had the highest order value (~£334) but stopped buying during the peak season, likely switching supplier. The top 100 of them hold 52% of the segment's revenue.
-- **Revenue depends on few accounts.** Half of Champion revenue comes from the top 10% of Champions.
+**Customers leave after the first order.** 33% of customers bought only once. Only half come back within 90 days of their first order, and the chance of coming back rises with every order.
+
+![Share of customers who place their next order within 90 days, by order number](figures/next_order_by_order_number.svg)
+
+**How to read the chart:** each bar is one order number: every customer's 1st order, their 2nd order, and so on. Its height is the share of customers who placed their **next** order within 90 days. **n = number of customers** who placed that order at least 90 days before the data ends, so all of them had 90 days to come back. **What it shows:** the lowest bar is the first one: 51% come back after their 1st order, against 65% after the 2nd and 89% after the 6th. Getting the 2nd order is the weakest point.
+
+**The best buyers went quiet.** At Risk customers spend about £334 per order, as much as Champions (£331), but stopped buying just as the peak season began, likely switching supplier.
+
+![Monthly revenue from today's At Risk customers, Dec 2009 to Dec 2010](figures/at_risk_monthly_revenue.svg)
+
+**How to read the chart:** each bar is the revenue, in thousand pounds (£k), that the 593 customers who are At Risk today brought in each month. The shaded months are the peak season. The dashed line is their average month before they stopped. **What it shows:** this group bought steadily, about £113k a month, and £147k in September, then nothing from October. A customer is At Risk precisely because they have not bought lately, so the empty months are expected. The point is what was lost: in the months when everyone else spent the most, this group spent nothing.
+
+**Revenue depends on few accounts.**
+
+![Share of segment revenue brought in by the top x% of customers, Champions and At Risk](figures/revenue_concentration.svg)
+
+**How to read the chart:** the customers of each segment are lined up from the biggest spender to the smallest. A point on the line reads: the top x% of customers (across) bring in y% of the segment's revenue (up). The dashed diagonal is what it would look like if every customer spent the same; the higher a line bows above it, the more the revenue sits with a few customers. **What it shows:** the top 10% of Champions (114 customers) bring in 56% of Champion revenue, and the top 100 At Risk customers bring in 52% of At Risk revenue. Losing a handful of these accounts costs as much as losing hundreds of small ones, so they are the ones to call personally.
 
 **Why a model is needed:** segments only describe the past. To decide where to spend, we need to know what each customer will be worth **in the future**, and which ones are likely to stay.
 
