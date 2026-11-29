@@ -2,6 +2,10 @@
 
 *Online Retail II (UCI), 2009–2010 · Nov 27, 2026*
 
+## Objective
+
+**To improve profit margin by predicting the CLV of each customer and proposing the right action for each segment.**
+
 ## Summary
 
 **If we do nothing, next year's revenue falls about 2% (to £8.64M), led by Champions (−13%) and At Risk (−26%). With the four campaigns, revenue is about £355k (+4.1%) and gross profit about £69k (+2.7%) higher than doing nothing.** These are estimates from the models and stated assumptions; A/B tests confirm them.
@@ -11,6 +15,18 @@
 ## The data
 
 One year (Dec 2009 – Dec 2010) of invoices from a UK online gift wholesaler: **4,314 customers, 19,215 invoices, £8.83M revenue**. Rows without a customer ID and cancelled invoices were removed (77.6% of rows kept).
+
+## How to read the notebook
+
+`notebook.ipynb` holds the code and charts behind every number in this report. It has three parts that follow the report's sections:
+
+| Report section | Notebook part | Notebook sections |
+| --- | --- | --- |
+| 1. What happened? 2. Why? | Part 1. Exploratory analysis | 1–6 cleaning and monthly revenue; 7–11 RFM segments; 12 where customers are lost; 13 recommendations per segment |
+| 3. What happens if we do nothing? | Part 2. Modelling and evaluation | 14 purchase forecast (BG/NBD); 15 time to churn (Kaplan–Meier); 16 value per purchase and CLV (Gamma–Gamma); 17 model accuracy |
+| 4. What happens if we act? 5. Business impact | Part 3. From model to action | 18 simulated A/B test, power and break-even; 19 rollout plan |
+
+Each notebook section starts with a short note on what it does, and the *Observations* cells sum up its findings. Run it top to bottom with the `.venv` kernel (about 1–2 minutes).
 
 ## 1. What happened? (Descriptive)
 
