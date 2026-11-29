@@ -1,10 +1,11 @@
-# Customer Lifetime Value & Churn Analytics: Findings and Campaign Recommendations
+# Customer Lifetime Value Prediction & Churn Analytics: Findings and Campaign Recommendations
 
 *Online Retail II (UCI), 2009–2010 · Nov 27, 2026*
 
 ## Objective
 
 **To improve profit margin by predicting the CLV of each customer and proposing the right action for each segment.**
+
 
 ## Summary
 
